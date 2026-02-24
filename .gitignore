@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Virtual Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Model Weights & Caches (large files)
+*.bin
+*.pt
+*.pth
+*.onnx
+*.safetensors
+model_cache/
+
+# FAISS index files (can be regenerated)
+*.index
+*.faiss
+
+# HuggingFace cache
+transformers_cache/
+
+# Package files
+*.egg-info/
+dist/
+build/
+
+# Data files (large PDFs — keep in Drive or download separately)
+# Uncomment the line below if PDFs should not be tracked in git
+# data/*.pdf
+
+# Logs and outputs
+*.log
+*.png
+*.csv
